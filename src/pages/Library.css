@@ -1,0 +1,24 @@
+.library-container {
+  width: 100%;
+  max-width: 900px;
+  padding: 15px;
+}
+
+
+body {
+  background: linear-gradient(135deg, #fce1da, #fbf1e6);
+}
+
+.card {
+  border-radius: 15px;
+}
+
+.book-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fbf1e6;
+  padding: 10px;
+  border-radius: 10px;
+  margin-bottom: 8px;
+}
